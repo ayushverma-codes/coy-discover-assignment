@@ -1,0 +1,54 @@
+# Dependencies and package-manager caches
+/node_modules/
+/.npm/
+/.pnp
+.pnp.*
+
+# Next.js, TypeScript, and build output
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Runtime databases and SQLite sidecar files
+/data/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Test reports and browser artifacts
+/coverage/
+/playwright-report/
+/test-results/
+/playwright/.cache/
+/.vitest/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+/.vercel/
+
+# Logs and temporary output
+*.log
+/tmp/
+/temp/
+/output/
+
+# Private assignment material and product exploration
+/Coy SDE Intern Assignment.pdf
+/docs/private/
+
+# Operating-system and editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+/.idea/

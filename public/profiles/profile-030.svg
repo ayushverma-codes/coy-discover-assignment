@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600"
+     height="800"
+     viewBox="0 0 600 800">
+
+  <rect width="600" height="800"
+        fill="#E7DFFF"/>
+
+  <circle cx="300" cy="260" r="125"
+          fill="#A291CF"/>
+
+  <path d="M65 800 V680
+           Q65 430 300 430
+           Q535 430 535 680
+           V800 Z"
+        fill="#A291CF"/>
+
+  <circle cx="510" cy="110" r="45"
+          fill="#FFFFFF" opacity="0.35"/>
+
+  <circle cx="95" cy="140" r="25"
+          fill="#FFFFFF" opacity="0.35"/>
+
+  <text x="300" y="650"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="120"
+        font-weight="bold"
+        fill="#FFFFFF">R</text>
+</svg>
