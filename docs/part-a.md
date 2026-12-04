@@ -1,21 +1,41 @@
-# Part A · Product recommendations
+# Part A: Suggestions for Coy
 
-## Product exploration
+## What I explored
 
-I completed email verification and opened the invite link in an incognito browser, where the invite code was already populated. I explored the crush and slot-management interfaces and inspected the extra-slots purchase screen without making a purchase. I also inspected the anonymous note interface without sending a note.
+I completed email verification, opened the invite link in an incognito window, and looked through the crush, slot-management, and extra-slots screens. The invite code was already filled in when I opened the link. I did not buy any extra slots. I also looked at the anonymous note interface without sending a note.
 
-## Crush Lifecycle and Slot Management
+Phone OTP login and actually adding a crush are still pending, so my observations below are based on the screens I have explored so far.
 
-The tutorial mentioned a 30-day slot cooldown. During exploration, I could not find a clear way to withdraw a crush. These observations leave open whether withdrawal exists and when the cooldown starts.
+## 1. Withdraw a crush and see when the slot becomes available
 
-Give each entry in the user's private crush list a clear **Withdraw interest** action. Before confirmation, show whether the slot becomes available immediately or enters cooldown. In the slot summary, show available slots, slots in cooldown, and the date each one becomes available. Use private status updates and avoid notifying the other person or exposing whether they had reciprocated through the withdrawal flow.
+### What I noticed
 
-Interest can change. An accessible withdrawal action lets users act on that change, and a clear recovery date lets them plan their next action or evaluate extra slots without guessing. The privacy of the action matters because a recipient-facing change could reveal interest the user intended to keep anonymous.
+The tutorial mentioned a 30-day slot cooldown, but I could not find a clear way to withdraw a crush while exploring the interface. I also was not sure when the cooldown starts. I would want to understand this before deciding whether I need to buy another slot.
 
-## Anonymous Interaction Privacy Controls
+### What I would add
 
-Reviewing the anonymous note interface surfaced a question about recipient control. Delivery, filtering, and notification behavior remain unverified.
+I would add a **Withdraw interest** option beside each person in the private crush list. Before confirming, the app should explain what happens to the slot: whether it becomes available immediately or goes into cooldown. A small slot summary could show how many slots are available and when each slot in cooldown will become available again.
 
-Add a dedicated privacy section with a control for unsolicited anonymous notes, a temporary pause for new anonymous interactions, and separate notification settings for anonymous notes and matches. Show the active settings and when a timed pause ends. Define the effect on existing items in the interface. Keep delivery decisions private so senders cannot infer that a specific person muted or paused interactions.
+### Why I think it is needed
 
-Anonymous interactions can be welcome at one time and intrusive at another. A pause gives users a reversible way to step back. Splitting delivery from notifications lets someone keep receiving interactions quietly, or keep match alerts while turning off anonymous-note alerts. These choices give recipients control while preserving sender anonymity.
+Someone's interest can change, and they should have a clear way to manage that. Showing the recovery date would also make the slot limit easier to understand. For example, if a slot becomes available tomorrow, the user can choose to wait before buying an extra one.
+
+Withdrawing interest should stay private. The other person should not receive a notification, and the confirmation should not reveal whether they had liked the user back.
+
+## 2. A pause option for anonymous notes
+
+### What I noticed
+
+Looking at the anonymous note interface made me think about the person receiving the notes. Receiving a note might be fun, but someone may also want a break from anonymous interactions. I have not tested note delivery or filtering, so I cannot confirm how the current app handles this.
+
+### What I would add
+
+I would add an **Anonymous notes** section in privacy settings. Users could turn new notes off or pause them for a chosen period. The screen should clearly show whether notes are enabled and when a pause ends. Existing notes could remain available, with that behavior explained beside the setting.
+
+I would also keep note notifications separate from match notifications. A user could then mute notes while still receiving an alert about a mutual match.
+
+### Why I think it is needed
+
+A user should be able to take a break without leaving the app completely. This would give them more control over how they use Coy, especially when they are busy or do not feel comfortable receiving anonymous notes.
+
+The setting should not expose the recipient's choice to a sender. For example, the sender should not see a message saying that a particular person has paused notes. That would help protect privacy on both sides.
